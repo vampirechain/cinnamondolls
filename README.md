@@ -1,5 +1,4 @@
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ytp7sbhcwoopepxbkxpiwi7miu&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=be49df&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ytp7sbhcwoopepxbkxpiwi7miu&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=6e2d86&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 <!--
 **lilychouuchouu/lilychouuchouu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
